@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TAS-EVENTS & BOOKINGS | Star Bookings, Club-Events, DJs & Hochzeiten</title>
+    <title>TAS-EVENTS & BOOKINGS | Star Bookings, Club-Events, DJs, Hochzeiten & Dekoration</title>
     <!-- Google Fonts & FontAwesome Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -537,7 +537,7 @@
             margin-bottom: 20px;
         }
 
-        /* DJS & DJING BEREICH (OHNE EINZELPROFILE/HÖRPROBEN) */
+        /* DJS & DJING BEREICH */
         .dj-section-box {
             background: var(--card-bg);
             border: 2px solid var(--neon-cyan);
@@ -641,21 +641,35 @@
             line-height: 1.6;
         }
 
-        /* SPONSOREN BEREICH */
+        /* AUSGEBAUTER SPONSOREN BEREICH */
         .sponsor-box {
             max-width: 1150px;
-            margin: 60px auto 0 auto;
-            padding: 42px;
+            margin: 65px auto 0 auto;
+            padding: 48px 38px;
             background: linear-gradient(135deg, rgba(240, 0, 255, 0.08), rgba(0, 210, 255, 0.08));
             border: 2px solid var(--neon-pink);
             border-radius: 20px;
             text-align: center;
-            box-shadow: 0 0 30px rgba(240, 0, 255, 0.2);
+            box-shadow: 0 0 35px rgba(240, 0, 255, 0.22);
+        }
+
+        .sponsor-badge {
+            display: inline-block;
+            background: rgba(240, 0, 255, 0.2);
+            border: 1px solid var(--neon-pink);
+            color: #fff;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.82rem;
+            padding: 6px 16px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 14px;
         }
 
         .sponsor-box h3 {
             font-family: 'Orbitron', sans-serif;
-            font-size: 2rem;
+            font-size: 2.1rem;
             color: #fff;
             margin-bottom: 15px;
             text-transform: uppercase;
@@ -666,15 +680,71 @@
             text-shadow: 0 0 10px var(--neon-pink);
         }
 
-        .sponsor-box p {
+        .sponsor-box > p {
             font-size: 1.15rem;
             color: var(--text-dim);
-            max-width: 820px;
-            margin: 0 auto 28px;
+            max-width: 840px;
+            margin: 0 auto 35px auto;
             line-height: 1.65;
         }
 
-        /* BEREICH 3: HOCHZEITEN, HENNA-ABENDE & FAMILIENFEIERN */
+        .sponsor-tiers-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 35px;
+            text-align: left;
+        }
+
+        .sponsor-tier-card {
+            background: rgba(13, 14, 23, 0.92);
+            border: 1px solid rgba(0, 210, 255, 0.35);
+            border-radius: 15px;
+            padding: 26px;
+            transition: 0.3s;
+        }
+
+        .sponsor-tier-card:hover {
+            border-color: var(--neon-pink);
+            transform: translateY(-5px);
+        }
+
+        .sponsor-tier-card i {
+            font-size: 1.9rem;
+            color: var(--neon-cyan);
+            margin-bottom: 12px;
+        }
+
+        .sponsor-tier-card h4 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            color: #fff;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .sponsor-tier-card ul {
+            list-style: none;
+            color: var(--text-dim);
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        .sponsor-tier-card ul li {
+            margin-bottom: 6px;
+            padding-left: 18px;
+            position: relative;
+        }
+
+        .sponsor-tier-card ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--neon-pink);
+            font-weight: bold;
+        }
+
+        /* BEREICH 3: HOCHZEITEN, DEKORATION, BUFFET & FAMILIENFEIERN */
         .wedding-section {
             background: linear-gradient(180deg, #0b0a0e 0%, #120f14 50%, #060609 100%);
             border-bottom: 1px solid rgba(229, 184, 105, 0.3);
@@ -694,7 +764,7 @@
             grid-template-columns: repeat(3, 1fr);
             gap: 28px;
             max-width: 1150px;
-            margin: 0 auto 45px auto;
+            margin: 0 auto 30px auto;
         }
 
         .wedding-card {
@@ -719,7 +789,7 @@
 
         .wedding-card h3 {
             font-family: 'Orbitron', sans-serif;
-            font-size: 1.2rem;
+            font-size: 1.18rem;
             color: var(--wedding-gold);
             margin-bottom: 12px;
             text-transform: uppercase;
@@ -729,6 +799,27 @@
             color: #d6d2c9;
             font-size: 1.05rem;
             line-height: 1.6;
+        }
+
+        /* HIGHLIGHT-LEISTE FÜR DEKORATION & GOURMETBUFFET */
+        .decor-buffet-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            max-width: 1150px;
+            margin: 0 auto 40px auto;
+        }
+
+        .gold-tag {
+            background: rgba(229, 184, 105, 0.12);
+            border: 1px solid var(--wedding-gold);
+            color: #f5dfb3;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 0.98rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
         }
 
         .wedding-steps {
@@ -949,6 +1040,7 @@
             .promoter-grid,
             .dj-styles-grid,
             .services-grid,
+            .sponsor-tiers-grid,
             .wedding-grid,
             .wedding-steps {
                 grid-template-columns: 1fr;
@@ -1001,8 +1093,8 @@
                     </div>
                 </li>
                 <li><a href="#club-events" onclick="closeMobileMenu()">Club-Events</a></li>
-                <li><a href="#hochzeiten" onclick="closeMobileMenu()">Hochzeiten & Feiern</a></li>
-                <li><a href="#sponsoring" onclick="closeMobileMenu()">Sponsoring</a></li>
+                <li><a href="#hochzeiten" onclick="closeMobileMenu()">Hochzeiten & Deko</a></li>
+                <li><a href="#sponsoring" onclick="closeMobileMenu()">Sponsoren</a></li>
                 <li><a href="#booking" onclick="closeMobileMenu()">Kontakt</a></li>
                 <li>
                     <a href="https://www.instagram.com/tas.events.bookings" target="_blank" aria-label="Instagram" style="color: var(--neon-pink); font-size: 1.2rem;">
@@ -1017,7 +1109,7 @@
     <section class="hero" id="home">
         <h1 class="hero-title">Star Bookings, Club-Events & <span>Unvergessliche Feiern</span></h1>
         <p class="hero-subtitle">
-            Von internationalen Hip-Hop- & Pop-Acts über energiegeladene Club-Nächte bis hin zu stilvollen Hochzeiten, Henna-Abenden und Familienfeiern – wähle deinen Bereich und starte direkt deine unverbindliche Anfrage.
+            Von internationalen Hip-Hop- & Pop-Acts über energiegeladene Club-Nächte bis hin zu stilvollen Hochzeiten, Henna-Abenden, exklusiver Saaldekoration und Gourmetbuffets – wähle deinen Bereich und starte direkt deine unverbindliche Anfrage.
         </p>
         <div class="btn-group">
             <a href="#booking" class="btn-neon">Unverbindlich Anfragen</a>
@@ -1037,16 +1129,16 @@
 
             <a href="#club-events" class="pillar-card pink-pillar">
                 <i class="fas fa-music pillar-icon"></i>
-                <h3>2. Club-Events & Partys</h3>
+                <h3>2. Club-Events & Sponsoren</h3>
                 <p>Eigene Party-Konzepte, Hallen- & Club-Nächte, Sound & Licht sowie attraktive Sponsoring-Partnerschaften.</p>
-                <span class="pillar-link">Club-Events entdecken →</span>
+                <span class="pillar-link">Club-Events & Sponsoren →</span>
             </a>
 
             <a href="#hochzeiten" class="pillar-card wedding-pillar">
-                <i class="fas fa-rings-wedding pillar-icon"></i>
-                <h3>3. Hochzeiten & Familienfeiern</h3>
-                <p>Traumhochzeiten, Henna-Abende (Kına Gecesi) & Familienfeste mit DJ, Live-Musik und Moderation auf Deutsch.</p>
-                <span class="pillar-link">Hochzeiten & Feiern ansehen →</span>
+                <i class="fas fa-gem pillar-icon"></i>
+                <h3>3. Hochzeiten, Deko & Buffet</h3>
+                <p>Traumhochzeiten, Henna-Abende, Saal- & Tischdekoration, Eingangsdeko, Brauttisch, Gourmetbuffet & DJ.</p>
+                <span class="pillar-link">Hochzeiten & Deko ansehen →</span>
             </a>
         </div>
     </section>
@@ -1060,7 +1152,7 @@
             <span class="tag">Deutscher Rap & Urban</span>
             <span class="tag">Club-DJs & Electronic</span>
             <span class="tag">Hochzeiten & Henna-Abende</span>
-            <span class="tag">80s & Oldschool Classics</span>
+            <span class="tag">Saaldeko & Gourmetbuffet</span>
         </div>
     </section>
 
@@ -1193,13 +1285,13 @@
     </section>
 
     <!-- ========================================================= -->
-    <!-- BEREICH 2: CLUB-EVENTS & EIGENVERANSTALTUNGEN             -->
+    <!-- BEREICH 2: CLUB-EVENTS & SPONSOREN GESUCHT                -->
     <!-- ========================================================= -->
     <section class="section-wrapper club-events-section" id="club-events">
         <span class="section-badge">Bereich 02 // Partys, Festivals & Kooperationen</span>
         <h2 class="section-title">Club-Events & <span>Eigenveranstaltungen</span></h2>
         <p class="section-lead">
-            Neben der Künstlervermittlung konzipieren und organisieren wir eigene Party-Reihen, Club-Nächte und Hallen-Events – inklusive starker Musik-Konzepte, Bühnentechnik und Partner-Präsentationen.
+            Neben der Künstlervermittlung konzipieren und organisieren wir eigene Party-Reihen, Club-Nächte und Hallen-Events – inklusive starker Musik-Konzepte, Bühnentechnik und attraktiver Werbeflächen für Partner.
         </p>
 
         <div class="services-grid">
@@ -1222,65 +1314,114 @@
             </div>
         </div>
 
-        <!-- SPONSOREN BEREICH -->
+        <!-- AUSGEBAUTER SPONSOREN BEREICH -->
         <div class="sponsor-box" id="sponsoring">
-            <h3>Werde <span>Sponsor</span> & Event-Partner!</h3>
+            <span class="sponsor-badge">Kooperationen & Markenpräsenz</span>
+            <h3><span>Sponsoren</span> & Event-Partner gesucht!</h3>
             <p>
-                Du möchtest dein Unternehmen, deine Marke oder deine Produkte auf unseren Partys und Groß-Events sichtbar machen? Wir bieten attraktive Werbeflächen auf Flyern, Social Media, LED-Screens und VIP-Bereichen vor Ort. Sprich uns gerne für eine Partnerschaft an!
+                Du möchtest dein Unternehmen, deine Marke, deinen Shop oder deine Produkte auf unseren kommenden Partys, Konzerten und Groß-Events einem begeisterten Publikum präsentieren? Wir suchen starke Partner für gemeinsame Erfolge und bieten maßgeschneiderte Sponsoring-Pakete mit hoher Sichtbarkeit – online wie vor Ort.
             </p>
-            <a href="#booking" onclick="selectBookingOption('Sponsoring / Partner-Anfrage', 'Sponsoring-Anfrage: ')" class="btn-neon">Jetzt Sponsoring Anfragen</a>
+
+            <div class="sponsor-tiers-grid">
+                <div class="sponsor-tier-card">
+                    <i class="fas fa-crown"></i>
+                    <h4>1. Haupt- & Event-Sponsor</h4>
+                    <ul>
+                        <li>Logo-Präsenz auf allen Event-Flyern, Plakaten & Social-Media-Ankündigungen</li>
+                        <li>Sichtbarkeit auf LED-Screens & Bannern direkt im Bühnen-/Hallenbereich</li>
+                        <li>Nennung in Promo-Videos, Instagram Reels & durch die Moderation</li>
+                        <li>Exklusive VIP-Tickets & Gästelisten-Kontingent für dich und dein Team</li>
+                    </ul>
+                </div>
+
+                <div class="sponsor-tier-card">
+                    <i class="fas fa-star"></i>
+                    <h4>2. VIP- & Lounge-Partner</h4>
+                    <ul>
+                        <li>Branding im exklusiven VIP-Bereich oder am roten Teppich / Fotowand</li>
+                        <li>Auslage von Gutscheinen, Flyern oder Give-Aways für die Gäste</li>
+                        <li>Verlinkung und Vorstellung deines Unternehmens auf unseren Kanälen</li>
+                        <li>Ideale Plattform für regionale Unternehmen, Gastronomie & Lifestyle-Marken</li>
+                    </ul>
+                </div>
+
+                <div class="sponsor-tier-card">
+                    <i class="fas fa-gift"></i>
+                    <h4>3. Sach- & Produkt-Sponsor</h4>
+                    <ul>
+                        <li>Bereitstellung von Produkten, Getränken, Technik, Drucksachen oder Gewinnspiel-Preisen</li>
+                        <li>Direktes Produkt-Sampling und Sichtbarkeit bei unseren Event-Besuchern</li>
+                        <li>Gegenseitige Cross-Promotion auf Instagram & bei unseren Veranstaltungen</li>
+                        <li>Flexibler Einstieg auch mit kleineren Budgets möglich</li>
+                    </ul>
+                </div>
+            </div>
+
+            <a href="#booking" onclick="selectBookingOption('Sponsoring / Partner-Anfrage', 'Sponsoring-Anfrage (Gewünschte Partnerschaft): ')" class="btn-neon">
+                <i class="fas fa-handshake"></i> Jetzt als Sponsor Anfragen
+            </a>
         </div>
     </section>
 
     <!-- ========================================================= -->
-    <!-- BEREICH 3: HOCHZEITEN, HENNA-ABENDE & FAMILIENFEIERN      -->
+    <!-- BEREICH 3: HOCHZEITEN, DEKORATION, BUFFET & FAMILIENFEIERN -->
     <!-- ========================================================= -->
     <section class="section-wrapper wedding-section" id="hochzeiten">
-        <span class="section-badge">Bereich 03 // Stilvoll, Emotional & Zuverlässig</span>
-        <h2 class="section-title">Hochzeiten, Henna-Abende & <span>Familienfeiern</span></h2>
+        <span class="section-badge">Bereich 03 // Stilvoll, Emotional & Komplett Organisiert</span>
+        <h2 class="section-title">Hochzeiten, Dekoration & <span>Gourmetbuffet</span></h2>
         <p class="section-lead">
-            Euer großer Tag verdient eine perfekte Organisation und beste Stimmung auf der Tanzfläche. Wir begleiten Hochzeiten, Henna-Abende (Kına Gecesi), Verlobungen und Familienfeiern mit persönlicher Planung, DJs, Live-Musik und Moderation auf Deutsch.
+            Euer großer Tag verdient ein unvergessliches Ambiente, erstklassiges Essen und beste Stimmung auf der Tanzfläche. Wir begleiten Hochzeiten, Henna-Abende (Kına Gecesi) und Familienfeiern – von der Saaldekoration und dem Brauttisch bis zum Gourmetbuffet, DJ und der Moderation auf Deutsch.
         </p>
+
+        <!-- SCHLAGWORT-LEISTE FÜR DEKO & BUFFET -->
+        <div class="decor-buffet-tags">
+            <span class="gold-tag">✨ Saaldekoration</span>
+            <span class="gold-tag">🕯️ Tischdekoration</span>
+            <span class="gold-tag">🌸 Eingangsdeko</span>
+            <span class="gold-tag">👑 Brauttisch-Design</span>
+            <span class="gold-tag">🍽️ Gourmetbuffet</span>
+            <span class="gold-tag">🎧 DJ, Live-Musik & Deutsche Moderation</span>
+        </div>
 
         <div class="wedding-grid">
             <div class="wedding-card">
+                <i class="fas fa-gem"></i>
+                <h3>Saal-, Tisch- & Eingangsdeko</h3>
+                <p>Wir verwandeln eure Location in eine Traumkulisse: stilvolle <strong>Saaldekoration</strong>, edle <strong>Tischdekoration</strong>, eine beeindruckende <strong>Eingangsdeko</strong> für den großen Empfang sowie ein individuell gestalteter <strong>Brauttisch</strong> als Herzstück des Saals.</p>
+            </div>
+
+            <div class="wedding-card">
+                <i class="fas fa-utensils"></i>
+                <h3>Gourmetbuffet & Bewirtung</h3>
+                <p>Kulinarischer Genuss für eure Gäste: Wir organisieren ein abwechslungsreiches <strong>Gourmetbuffet</strong> mit warmen und kalten Spezialitäten, stilvoller Präsentation und abgestimmtem Service – passend zu euren Wünschen und eurer Gästeanzahl.</p>
+            </div>
+
+            <div class="wedding-card">
                 <i class="fas fa-heart"></i>
-                <h3>Hochzeitsplanung & Ablauf</h3>
-                <p>Wir unterstützen euch bei der strukturierten Planung eures Hochzeitstages – vom Sektempfang über den Hochzeitstanz bis zur Party am Abend, inklusive Moderation auf Deutsch.</p>
-            </div>
-
-            <div class="wedding-card">
-                <i class="fas fa-sparkles"></i>
-                <h3>Henna-Abende (Kına Gecesi)</h3>
-                <p>Tradition trifft auf moderne Party-Stimmung: Wir sorgen für die passende musikalische Begleitung, stimmungsvolle Licht-Effekte und einen reibungslosen Ablauf für Braut, Familie und Gäste.</p>
-            </div>
-
-            <div class="wedding-card">
-                <i class="fas fa-glass-cheers"></i>
-                <h3>Familienfeiern & Jubiläen</h3>
-                <p>Ob Verlobung, runder Geburtstag oder großes Familienfest: Wir liefern den passenden DJ, Live-Musiker sowie Ton- und Lichttechnik exakt abgestimmt auf eure Location und Gäste.</p>
+                <h3>Hochzeit, Henna-Abend & Familienfeier</h3>
+                <p>Ob Traumhochzeit, Henna-Abend (Kına Gecesi), Verlobung oder Familienfest: Wir koordinieren den kompletten Ablauf inklusive DJ, Live-Musik, Licht-Effekten und souveräner <strong>Moderation auf Deutsch</strong>.</p>
             </div>
         </div>
 
-        <!-- 3 SCHRITTE FÜR BRAUTPAARE -->
+        <!-- 3 SCHRITTE FÜR BRAUTPAARE & FAMILIEN -->
         <div class="wedding-steps">
             <div class="wedding-step">
                 <strong>1. Unverbindliches Erstgespräch</strong>
-                <span>Wir besprechen eure Wünsche, euer Datum, die Location und den groben Rahmen – ganz entspannt per Telefon, WhatsApp oder persönlich.</span>
+                <span>Wir besprechen eure Wünsche zu Dekoration, Brauttisch, Gourmetbuffet, Musik und Datum – ganz entspannt per Telefon, WhatsApp oder persönlich.</span>
             </div>
             <div class="wedding-step">
                 <strong>2. Individuelles Konzept & Angebot</strong>
-                <span>Ihr erhaltet ein transparentes Angebot für genau die Leistungen, die ihr wirklich braucht (z. B. Komplett-Begleitung oder nur DJ & Technik).</span>
+                <span>Ihr erhaltet ein transparentes Angebot für genau die Bausteine, die ihr euch wünscht (Komplettpaket oder gezielte Einzelleistungen).</span>
             </div>
             <div class="wedding-step">
                 <strong>3. Entspannt Feiern vor Ort</strong>
-                <span>Am Tag der Feier kümmern wir uns um Technik, Musik und Ablauf, damit ihr den Moment mit euren Liebsten genießen könnt.</span>
+                <span>Am Tag der Feier sorgen wir dafür, dass Saal, Buffet, Technik und Ablauf reibungslos stehen, damit ihr den Moment mit euren Liebsten genießen könnt.</span>
             </div>
         </div>
 
         <div style="text-align: center;">
-            <a href="#booking" onclick="selectBookingOption('Hochzeit / Henna-Abend / Familienfeier', 'Anfrage für Hochzeit / Feier: ')" class="btn-neon btn-gold">
-                <i class="fas fa-calendar-check"></i> Termin für Hochzeit / Feier Anfragen
+            <a href="#booking" onclick="selectBookingOption('Hochzeit / Dekoration / Gourmetbuffet / Familienfeier', 'Anfrage für Hochzeit / Deko / Gourmetbuffet: ')" class="btn-neon btn-gold">
+                <i class="fas fa-calendar-check"></i> Termin & Angebot für Feier Anfragen
             </a>
         </div>
     </section>
@@ -1337,13 +1478,13 @@
                 <option value="" disabled selected>Was ist dein Anliegen?</option>
                 <option value="Star Booking (Cali Swag District / Ayo & Teo / US / TR Stars)">Star Booking (Cali Swag District / Ayo & Teo / US / TR / DE Stars)</option>
                 <option value="Club Party / DJ Booking">Club-Event, Party & DJ Booking</option>
-                <option value="Hochzeit / Henna-Abend / Familienfeier">Hochzeit, Henna-Abend & Familienfeier</option>
+                <option value="Hochzeit / Dekoration / Gourmetbuffet / Familienfeier">Hochzeit, Saaldeko, Brauttisch, Gourmetbuffet & Familienfeier</option>
                 <option value="Sponsoring / Partner-Anfrage">🤝 Sponsoring & Event-Partnerschaft</option>
             </select>
             
             <input type="text" name="fi-data-date_location" placeholder="Wann & wo soll das Event stattfinden? (Datum & Stadt / Location)" required>
             
-            <textarea id="messageBox" name="fi-text-message" rows="5" placeholder="Deine Nachricht an uns (z. B. gewünschter Künstler oder DJ, ungefähre Gästeanzahl, Ablaufwünsche...)" required></textarea>
+            <textarea id="messageBox" name="fi-text-message" rows="5" placeholder="Deine Nachricht an uns (z. B. gewünschter Künstler oder DJ, Saaldeko/Brauttisch/Gourmetbuffet, Sponsoring-Ideen, Gästeanzahl...)" required></textarea>
 
             <label class="privacy-check">
                 <input type="checkbox" required>
